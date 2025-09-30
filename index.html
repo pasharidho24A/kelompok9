@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aroma Cafe - OOP System</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f4f1eb;margin:0;padding:20px}
+    .container{max-width:800px;margin:auto;background:#fff;padding:30px;border-radius:10px;box-shadow:0 4px 8px rgba(0,0,0,.1)}
+    .header{text-align:center;color:#8B4513;margin-bottom:30px}
+    .menu-item{background:#f8f5f0;margin:10px 0;padding:15px;border-radius:5px;border-left:4px solid #D2B48C}
+    .btn{background:#8B4513;color:#fff;border:none;padding:8px 16px;border-radius:4px;cursor:pointer;margin:5px}
+    .btn:hover{background:#A0522D}
+    .order-summary{background:#e8f5e8;padding:15px;margin-top:20px;border-radius:5px;border:1px solid #4CAF50}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1 id="cafeTitle"></h1><p id="cafeSubtitle"></p>
+    </div>
+    <div id="menuDisplay"></div>
+    <h3>Kelola Pesanan:</h3>
+    <button class="btn" onclick="cafeSystem.addOrder('Espresso')">Pesan Espresso</button>
+    <button class="btn" onclick="cafeSystem.addOrder('Cappuccino')">Pesan Cappuccino</button>
+    <button class="btn" onclick="cafeSystem.addOrder('Latte')">Pesan Latte</button>
+    <button class="btn" onclick="cafeSystem.addOrder('Caramel Macchiato')">Pesan Caramel Macchiato</button>
+    <button class="btn" onclick="cafeSystem.showOrders()">Lihat Pesanan</button>
+    <button class="btn" onclick="cafeSystem.clearOrders()">Hapus Semua</button>
+    <div id="orderSummary"></div>
+  </div>
+  <script src="Caffe_Mantap.js"></script>
+</body>
+</html>
